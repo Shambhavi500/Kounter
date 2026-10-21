@@ -2,3 +2,6 @@
 Thumbs.db
 Video/
 node_modules/
+
+# Local tooling
+.claude/
